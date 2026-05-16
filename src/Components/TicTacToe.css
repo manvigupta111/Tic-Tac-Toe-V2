@@ -1,0 +1,14 @@
+.container {
+  display: grid;
+  gap: 4px;
+}
+
+.square {
+  width: 80px;
+  height: 80px;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
